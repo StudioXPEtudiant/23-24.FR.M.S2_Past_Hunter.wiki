@@ -5,7 +5,7 @@ description dujeu
 ## controle
 [Dinosaures](Dinosaures)
 ## histoire
-**gras**
+
 
 ## boucles de gameplays
 ### court
