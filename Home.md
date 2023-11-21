@@ -3,7 +3,7 @@ Welcome to the 23-24.FR.M.S2_Past_Hunter wiki!
 description dujeu
 
 ## controle
-
+[Dinosaures](Dinosaures)
 ## histoire
 
 ## boucles de gameplays
