@@ -1,4 +1,3 @@
-Liste des dino
 diffèrent type de dinosaure:
 
 Carnivore menace pour le joueur 
