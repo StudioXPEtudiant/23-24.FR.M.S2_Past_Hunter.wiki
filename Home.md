@@ -4,7 +4,7 @@ description dujeu
 
 ## controle
 [Dinosaures](Dinosaures)
-[controle du perso]
+[controle du perso](controleduperso)
 ## histoire
 [Zones](Zones)
 
