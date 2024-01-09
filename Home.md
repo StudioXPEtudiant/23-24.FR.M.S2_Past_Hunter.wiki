@@ -9,7 +9,7 @@ description dujeu
 [Zones](Zones)
 
 ## boucles de gameplays
-### court
+### short
 but d'une petite partie ou de quelques minute de jeu
 ### moyen
 but d'une partie moyenne ou de quelques heure de jeu
