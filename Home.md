@@ -5,8 +5,8 @@ description dujeu
 ## controle
 [controle du perso](controleduperso)
 ## histoire
-[Zones](Zones)
-[Dinosaures](Dinosaures)
+[Zones](Zones) 
+      [Dinosaures](Dinosaures)
 ## boucles de gameplays
 ### court
 but d'une petite partie ou de quelques minute de jeu
