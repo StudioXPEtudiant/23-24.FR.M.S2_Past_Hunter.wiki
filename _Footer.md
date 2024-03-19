@@ -1,1 +1,1 @@
- pouvoir prendre max 3 armes pour se défendre et pouvoir switch entre elle et dans l inventaire pouvoir mettre max 15 arme nourriture équipement  qu'on veut  
+#  pouvoir prendre max 3 armes pour se défendre et pouvoir switch entre elle et dans l inventaire pouvoir mettre max 15 arme nourriture équipement  qu'on veut  
